@@ -6,7 +6,7 @@ st.title("🏆 Kaun Banega Crorepati 🏆")
 
 ques = [
     ["Capital of Rajasthan?", "jaipur", 10],
-    ["3th planet in solar system", "earth", 14],
+    ["3rd planet in solar system", "earth", 14],
     ["M.S Dhoni daughter's name?", "ziva", 7],
     ["jai ho!", "ghannu baba ki", 75]
 ]
