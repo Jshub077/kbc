@@ -8,7 +8,9 @@ ques = [
     ["Capital of Rajasthan?", "jaipur", 10],
     ["3rd planet in solar system", "earth", 14],
     ["M.S Dhoni daughter's name?", "ziva", 7],
-    ["jai ho!", "ghannu baba ki", 75]
+    ["jai ho!", "ghannu baba ki", 75],
+    ["honey ke papa ka naam", "suresh", 51],
+    ["pooji ke pita shree ka name, "hanuman", 99]
 ]
 
 # Initialize game state
