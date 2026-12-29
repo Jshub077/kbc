@@ -10,7 +10,7 @@ ques = [
     ["M.S Dhoni daughter's name?", "ziva", 7],
     ["jai ho!", "ghannu baba ki", 75],
     ["honey ke papa ka naam", "suresh", 51],
-    ["pooji ke pita shree ka name, "hanuman", 99]
+    ["pooji ke pita shree ka name", "hanuman", 99]
 ]
 
 # Initialize game state
